@@ -1,0 +1,6 @@
+{
+  "name": "TorqueERP Autopartes",
+  "description": "Sistema ERP local para venta de autopartes con inventario en tiempo real, catálogo de proveedores, órdenes de compra y diseño completo de base de datos MySQL 8.0 listo para Cloud Run.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
